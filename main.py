@@ -1,8 +1,8 @@
 import os
 
 ENTRY = (
-    "Formula: [Name], [specific problem] costing [company] ~$[amount]/month?\n"
-    "Example: Maya, broken checkout links costing Northwind ~$4,800/month?"
+    "Formula: [Name], found [specific leak] costing [company] ~$[amount]/month?\n"
+    "Example: Maya, found 3 broken checkout links costing Northwind ~$4,800/month?"
 )
 
 
